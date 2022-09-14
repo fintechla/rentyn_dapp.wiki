@@ -1,7 +1,7 @@
 Welcome to the rentyn_dapp wiki!
 
 Rentyn
-Synthetic products to protect your wealth from inflation through real estate investments.
+Synthetic financial products to protect your wealth from inflation through real estate investments.
 
 Our challenge is how to protect low income people who do not own property from inflation and can maintain their purchasing power without financial risks.
 
